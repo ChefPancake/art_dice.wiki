@@ -17,20 +17,20 @@ Users can test the likelihood of a roll achieving a particular target. Currently
 * At least N symbols
 * At most N symbols
 
-## Roadmap
-
-### Probability Printouts
-
-Users should be able to retrieve a full table of probabilities from a roll and print them out as plain text, either to console or to a file.
-
 ### Collection types
 
-Not every game has players rolling a pool of dice and collecting the sum of the roll. Users should be able to specify one of 5 (for now) collection types for any roll and calculate those odds:
+Not every game has players rolling a pool of dice and collecting the sum of the roll. Users can specify one of 5 collection types for any roll and calculate those odds:
 * Sum all
 * Take highest N symbols
 * Take lowest N symbols
 * Remove highest N symbols
 * Remove lowest N symbols
+
+## Roadmap
+
+### Probability Printouts
+
+Users should be able to retrieve a full table of probabilities from a roll and print them out as plain text, either to console or to a file.
 
 ### Compare rolls
 
@@ -39,4 +39,3 @@ Users should be able to compare two Die rolls, providing a collection of symbols
 ### Rerolls
 
 Users should be able to calculate statistics of rerolls, provided a reroll scheme (likely an enum in code) that defines how players would choose which and how many dice to reroll.
-
