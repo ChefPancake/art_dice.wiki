@@ -1,4 +1,4 @@
-# Artisanal Dice
+# Artisanal Dice v0.2.0
 
 ## Purpose
 
@@ -26,15 +26,15 @@ Not every game has players rolling a pool of dice and collecting the sum of the 
 * Remove highest N symbols
 * Remove lowest N symbols
 
+### Comparing rolls
+
+Users can compare two Die rolls and produce probabilities of the outcome. Each dice pool's target symbols are independent of the other, allowing situations where one roller is totalling up `attack` sides, while the other is totalling up `defend` sides.
+
 ## Roadmap
 
 ### Probability Printouts
 
 Users should be able to retrieve a full table of probabilities from a roll and print them out as plain text, either to console or to a file.
-
-### Compare rolls
-
-Users should be able to compare two Die rolls, providing a collection of symbols for each roll, and produce probabilities of the outcome.
 
 ### Rerolls
 
